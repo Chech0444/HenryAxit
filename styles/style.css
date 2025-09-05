@@ -1,0 +1,591 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+header{
+    background-image: url("../assets/images/headerBg.png");
+}
+.navegador{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: #fff;
+}
+.navegador img{
+    width: 70px;
+    height: 30px;
+    margin-left: 140px;
+}
+.navegador ul{
+    margin-right: 40px;
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.navegador ul a {
+    text-decoration: none;
+    color: #fff;
+}
+.segundodiseño{
+    display: flex;
+    justify-content: space-between;
+    margin: 90px 100px 60px 130px;
+}
+.contenido h1{
+    color: #fff;
+    margin: 15px 0 15px 0;
+}
+.contenido span{
+    font-size: 20px;
+    color: #fff;
+}
+.contenido p{
+    margin: 25px 0 30px 0;
+    color: #8f8e8e;
+}
+.contenido button{
+    background: transparent;
+    border:  solid #fff;
+    color: #fff;
+    padding: 10px 25px;
+
+}
+.formulario{
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+
+.formulario h2 span{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;  
+    margin-bottom: 20px;
+}
+.formulario input{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+.formulario button{
+    width: 100%;
+    padding: 12px;
+    background: rgb(250, 116, 39);
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.contenido2{
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 20px 40px;
+    border-bottom: 2px solid #8f8e8e;
+}
+.testo{
+    margin-left: 93px;
+}
+.testo h3{
+    margin: 0 0 5px 0;
+}
+.contenido2 pre {
+    color: #8f8e8e;
+}
+.contenido2 img{
+    width: 500px;
+    height: 60px;
+    margin-right: 80px;
+}
+.contenidoIG{
+    background-color: #fff;
+}
+.contenedor1{
+    display: flex;
+    justify-content: space-between;
+    margin: 140px 140px 250px;
+}
+.botones button{
+    padding: 40px 30px;
+    margin: 1px;
+    background-color: #2b2a2a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+.botones .lili{
+    background-color: rgb(250, 116, 39);
+}
+.texto{
+    margin: 0 0 0 60px;
+}
+.texto h3{
+    margin-bottom: 35px;
+}
+.texto p{
+    color: #8f8e8e;
+}
+.texto button{
+    margin-top: 50px;
+    border: none;
+    color: #fff;
+    background-color: rgb(250, 116, 39);
+    width: 115px;
+    height: 40px;
+    border-radius: 5px;
+}
+.contenedor1 img{
+    margin-left: 20px;
+}
+.contenedor2{
+    display: flex;
+    justify-content: center;
+}
+.texto2{
+    margin-left: 190px;
+}
+.contenedor2 .image2{
+    width: 390px;
+    height: 290px;
+}
+.contenedor2 h3{
+    border-bottom: 2px solid rgb(250, 116, 39);
+    width: 130px;
+    margin-bottom: 25px;
+    padding: 12px 0;
+}
+.contenedor2 p.eee{
+    margin: 10px 0 10px 0;
+}
+.contenedor2 p {
+    color: #8f8e8e;
+    margin: 10px 0 10px 20px;
+}
+.doscosas img{
+    width: 50px;
+    height: 50px;
+    margin: auto;
+}
+.primercosa{
+    display: flex;
+}
+.primercosa h4{
+    margin: 10px 0 10px 20px;
+}
+.segundacosa{
+    display: flex;
+}
+.segundacosa h4{
+    margin: 10px 0 10px 20px;
+}
+.contenedor3{
+    display: flex;
+    margin: 230px 0px 230px 130px;
+}
+.contenedor3 h3{
+    border-bottom: 2px solid rgb(250, 116, 39);
+    width: 210px;
+    margin-bottom: 30px;
+    padding: 12px 0;
+}
+.contenedor3 p{
+    color: #8f8e8e;
+    margin-top: 20px;
+}
+.contenedor3 img{
+    width: 400px;
+    margin: 0px 0px 0 130px;
+}
+.contenidoIG2 {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.contenidoIG2 h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.contenidoIG2 span {
+    display: block;
+    color: #fa7427;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.contenidoIG2 p {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.contenedorgran {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.primero {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 5px;
+    width: 280px;
+    text-align: center;
+}
+
+.primero img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.primero h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.primero p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.seccion-precios {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 80px;
+    padding: 100px 100px;
+    background-color: #f4f5f4;
+}
+
+.texto-precios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.texto-precios h3 {
+    font-family: Raleway;
+    font-style: inherit;
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.texto-precios hr {
+    width: 10%;
+    border: none;
+    height: 3px;
+    background-color: #ee8e49;
+}
+
+.texto-precios p {
+    font-size: 14px;
+    max-width: 550px;
+    color: #908f8f;
+}
+
+.contenedor-planes {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plan {
+    background-color: #333232;
+    color: #979799;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 300ms;
+}
+
+.plan:hover {
+    transform: scale(103%);
+    transition: all 300ms;
+}
+
+.plan h2 {
+    color: #d8d8da;
+}
+
+.nombre-plan {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0px;
+    border-bottom: 1px solid #f6f6f6;
+}
+
+.precio-plan {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 4px solid #ee8e49;
+    padding-bottom: 20px;
+}
+
+.elemento-precio {
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.precio-plan span {
+    font-family: 'Raleway';
+    font-weight: 700;
+    font-size: 110px;
+}
+
+.titulo-precio {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.etiqueta-popular {
+    background-color: #ee8e49;
+    color: #fff;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.contenedor-items {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 90px;
+    gap: 20px;
+    background-color: #fffefe;
+    font-size: 14px;
+}
+
+.testimonials {
+    text-align: center;
+    padding: 60px 20px;
+}
+.testimonials h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+.testimonials span {
+    display: block;
+    color: #fa7427;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.testimonials p {
+    color: #777;
+    margin-bottom: 40px;
+}
+.testimonial-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.testimonial {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 5px;
+    width: 280px;
+}
+.testimonial p {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+.testimonial .author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.testimonial .author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.stylish {
+    background: linear-gradient(rgba(0, 0, 0, 0.4)), url("/assets/images/bg2.png");
+    text-align: center;
+    padding: 80px 20px;
+    color: #fff;
+}
+.stylish h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+.stylish span {
+    display: block;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.stylish p {
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+.stylish button {
+    background: transparent;
+    border:  solid #fff;
+    color: #fff;
+    padding: 10px 25px;
+}
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+}
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+.contact span {
+    display: block;
+    color: #fa7427;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.contact p {
+    color: #777;
+    margin-bottom: 30px;
+}
+.contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact input,
+.contact textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+.contact textarea {
+    resize: none;
+    height: 120px;
+}
+.contact button {
+    background: #fa7427;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.contact button:hover {
+    background: #e05f1d;
+}
+
+footer{
+    background-color: #000;
+    padding: 20px;
+    color: #8f8e8e;
+    font-size: 10px;
+    display: grid;
+    justify-content: center;
+}
+footer img{
+    width: 290px;
+    height: 26px;
+    margin: 10px;
+} 
+footer p{
+    margin-left: 110px;
+}
+/*responsive*/
+@media (max-width: 1199px) and (min-width: 992px) {
+  .segundodiseño {
+    margin: 70px 40px;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+  .contenedor1,
+  .contenedor2,
+  .contenedor3 {
+    flex-direction: column;
+    text-align: center;
+    margin: 40px 20px;
+  }
+  .contenedor-planes,
+  .testimonial-cards {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .navegador {
+    flex-direction: column;
+    height: auto;
+    padding: 1px;
+  }
+  .navegador ul {
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0 0 0;
+  }
+  .segundodiseño {
+    flex-direction: column;
+    margin: 20px;
+    text-align: center;
+    gap: 20px;
+  }
+  .contenido h1 {
+    font-size: 22px;
+  }
+  .contenido p {
+    font-size: 14px;
+  }
+  .formulario {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .contenido2 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+  .contenedorgran {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contenedor-planes,
+  .testimonial-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+  footer {
+    text-align: center;
+  }
+  footer img {
+    width: 200px;
+    height: auto;
+  }
+  footer p {
+    margin: 10px 0 0 0;
+  }
+}
